@@ -23,10 +23,10 @@ Results come from 37 flights logged in PX4 (Oct 25 to Dec 6, 2026): 16 manual an
 | Gripper release (bench, with bottle) | 20/20 runs | Met on bench |
 | Marker found from the hold position | 3/4 flights | Partly met |
 | Precision landing on the marker | Not run | Not demonstrated |
-| In-flight bottle release | Gripper was disabled in flight for safety | Not demonstrated |
+| Full delivery with bottle release | 1 flight (Dec 9 demo): marker detected and bottle released | Demonstrated once |
 | Low-battery and link-loss responses | Configured in PX4, not flown | Not demonstrated |
 
-The full fly, detect, land and drop sequence has not been demonstrated on the real drone. Details and per-flight data are in [docs/test-results.md](docs/test-results.md).
+**Dec 9 demo update:** in the public demo flight, the drone flew the mission, detected the marker, and released the bottle. This is one flight. Its log has not yet been analyzed, so it is not included in the numbers above. It is still unconfirmed whether PX4 precision-landed on the marker or landed normally near it. Details and per-flight data are in [docs/test-results.md](docs/test-results.md).
 
 ## How it works
 

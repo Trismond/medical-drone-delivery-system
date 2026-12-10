@@ -49,6 +49,10 @@ Source: PX4 flight logs 133 to 175 (Oct 25 to Dec 6, 2026) and the team's end-of
 
 The original plan called for 30 trials per test, 10 m waypoint missions, injected faults (low battery, link loss), and a precision landing on the marker followed by an in-flight release. These were not run. Missions were flown at 1.2 to 6.1 m so the camera could see the marker from the hold height. PX4 precision landing was not used.
 
+## Dec 9 demo flight
+
+In the public demo flight, the drone flew the delivery mission with the gripper enabled. The Pi detected the marker and the bottle was released, the first full delivery on the real drone. The flight log was not available for analysis when this was written, so it is not in the tables above. Still to confirm from the log: search time, landing distance, and whether PX4 used the Pi's landing target.
+
 ## Next steps
 
 Improve detection at the hold height, fix the land-detection problem seen in log 172, and fly the full sequence with the gripper enabled.
