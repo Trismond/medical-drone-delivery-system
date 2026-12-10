@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+delivery_logs/
+*.plan
+.DS_Store
